@@ -8,6 +8,6 @@
   *  Team History
   *  Achievements
 * Resources
-  *Media
-  *Guides & information
+  * Media
+  * Guides & information
   *
