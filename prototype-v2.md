@@ -1,5 +1,9 @@
-###Homepage
-##Desktop
-![desktop image](https://imgur.com/mGRLVQ7)
-##Mobile
-![mobile image ](https://imgur.com/hyRpRwq)
+# Homepage
+
+## Desktop
+
+![desktop image](https://i.imgur.com/mGRLVQ7.jpg)
+
+## Mobile
+
+![mobile image ](https://i.imgur.com/hyRpRwq.png)
